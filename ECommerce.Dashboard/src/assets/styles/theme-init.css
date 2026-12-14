@@ -1,0 +1,15 @@
+:root {
+  --el-color-primary: #5d87ff;
+  --custom-radius: 0.75rem;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--default-bg-color);
+}

@@ -1,0 +1,57 @@
+// 舊變數名稱保留，讓既有元件繼續相容；實際主題請改 main.scss 的 :root。
+$clr-black: #202b25;
+$clr-white: #ffffff;
+$clr-orange: #2a82db;
+$clr-light-orange: #b56643;
+$clr-light-gray: #e4e7df;
+$clr-light: #f0f1eb;
+$clr-whitesmoke: #f7f7f2;
+$clr-dark: #202b25;
+$clr-danger: #b54339;
+$clr-gray: #68736b;
+$font-family-manrope: 'Manrope', 'Noto Sans TC', 'Microsoft JhengHei', system-ui, sans-serif;
+$font-family-poppins: $font-family-manrope;
+$transition-ease:
+  color 180ms ease,
+  background-color 180ms ease,
+  border-color 180ms ease,
+  box-shadow 180ms ease,
+  transform 180ms ease;
+
+@mixin panel {
+  background: var(--su-surface);
+  border: 1px solid var(--su-border);
+  border-radius: var(--su-radius-lg);
+}
+
+@mixin primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  min-height: 4.8rem;
+  padding: 1.2rem 2.4rem;
+  border: 1px solid var(--su-primary);
+  border-radius: var(--su-radius-sm);
+  background: var(--su-primary);
+  color: var(--su-on-primary);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.4;
+  transition: $transition-ease;
+  &:hover {
+    background: var(--su-primary-hover);
+    border-color: var(--su-primary-hover);
+    color: var(--su-on-primary);
+  }
+}
+
+@mixin page-heading {
+  margin: 0;
+  color: var(--su-text);
+  font-family: $font-family-manrope;
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.15;
+  text-wrap: balance;
+}

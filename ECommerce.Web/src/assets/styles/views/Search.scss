@@ -1,0 +1,18 @@
+.search-content {
+  min-height: 65vh;
+  border: 0;
+
+  .container > article {
+    padding-block: 4rem 6rem !important;
+  }
+
+  .title-md + br {
+    display: none;
+  }
+
+  @media (max-width: 700px) {
+    .container > article {
+      padding-block: 3rem 4rem !important;
+    }
+  }
+}

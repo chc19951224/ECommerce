@@ -1,0 +1,282 @@
+@use '@/assets/styles/variables' as *;
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* 主題控制台：改這裡就能統一調整全站，不必逐一修改元件。 */
+:root {
+  color-scheme: light;
+  --su-primary: #23483d;
+  --su-primary-hover: #15372d;
+  --su-on-primary: #ffffff;
+  --su-primary-soft: #eaf0e9;
+  --su-accent: #ab5635;
+  --su-accent-soft: #f8ede3;
+  --su-bg: #f7f7f2;
+  --su-surface: #ffffff;
+  --su-surface-alt: #f0f2eb;
+  --su-text: #202b25;
+  --su-muted: #68736b;
+  --su-border: #e0e5dc;
+  --su-danger: #ad3d33;
+  --su-danger-soft: #fcf0ed;
+  --su-radius-sm: 0.8rem;
+  --su-radius-md: 1.4rem;
+  --su-radius-lg: 2rem;
+  --su-shadow: 0 0.8rem 3rem rgb(30 56 40 / 7%);
+  --su-content-width: 128rem;
+  --su-focus: #a76a2e;
+  --bs-body-color: var(--su-text);
+  --bs-body-bg: var(--su-bg);
+  --bs-border-color: var(--su-border);
+  --bs-link-color: var(--su-primary);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+}
+body {
+  margin: 0;
+  background: var(--su-bg);
+  color: var(--su-text);
+  font-family: $font-family-manrope;
+  font-size: 1.5rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+#app > main {
+  flex: 1;
+  min-width: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+figure,
+menu {
+  margin: 0;
+}
+ul,
+ol,
+menu {
+  padding: 0;
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: $transition-ease;
+}
+a:hover {
+  color: var(--su-primary);
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.img-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: inherit;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+input,
+textarea,
+select {
+  min-width: 0;
+  color: var(--su-text);
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--su-muted);
+  opacity: 0.85;
+}
+:where(a, button, input, textarea, select):focus-visible {
+  outline: 2px solid var(--su-focus);
+  outline-offset: 4px;
+}
+::selection {
+  background: var(--su-primary);
+  color: var(--su-on-primary);
+}
+
+/* 保留原專案 1rem = 10px 的計算方式，修正 Bootstrap 字級過小的問題。 */
+.fs-1 {
+  font-size: 3.2rem !important;
+}
+.fs-2 {
+  font-size: 2.8rem !important;
+}
+.fs-3 {
+  font-size: 2.3rem !important;
+}
+.fs-4 {
+  font-size: 1.9rem !important;
+}
+.fs-5 {
+  font-size: 1.5rem !important;
+}
+.fs-6,
+.fs-14 {
+  font-size: 1.4rem !important;
+}
+.font-poppins,
+.font-manrope {
+  font-family: $font-family-manrope;
+}
+.container {
+  width: 100%;
+  max-width: var(--su-content-width);
+  padding-inline: 3.2rem;
+  margin-inline: auto;
+}
+.grid {
+  display: grid;
+}
+.no-wrap {
+  white-space: nowrap;
+}
+.mx-auto {
+  margin-inline: auto;
+}
+.h-100 {
+  height: 100%;
+}
+.bold-icon::before {
+  font-weight: 700 !important;
+}
+.main-holder {
+  overflow-x: clip;
+}
+.overflow-x-hidden {
+  overflow-x: hidden;
+}
+.overflow-y-hidden {
+  overflow-y: hidden;
+}
+.text-orange,
+.text-light-orange {
+  color: var(--su-primary) !important;
+}
+.text-gray {
+  color: var(--su-muted) !important;
+}
+.text-black,
+.text-dark {
+  color: var(--su-text) !important;
+}
+.text-danger {
+  color: var(--su-danger) !important;
+}
+.text-light-gray {
+  color: var(--su-border);
+}
+.text-whitesmoke {
+  color: var(--su-bg);
+}
+.bg-orange {
+  background: var(--su-primary) !important;
+}
+.bg-light-orange {
+  background: var(--su-accent) !important;
+}
+.bg-whitesmoke {
+  background: var(--su-bg) !important;
+}
+.bg-light,
+.bg-light-gray {
+  background: var(--su-surface-alt) !important;
+}
+.bg-white {
+  background: var(--su-surface) !important;
+}
+.bg-black,
+.bg-dark {
+  background: var(--su-text) !important;
+}
+.bg-gray {
+  background: var(--su-muted) !important;
+}
+.bg-danger {
+  background: var(--su-danger) !important;
+}
+.vert-line {
+  flex: 0 0 1px;
+  width: 1px;
+  height: 1.4rem;
+  margin-inline: 1.6rem;
+  background: var(--su-border);
+}
+
+.title-md {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  h3 {
+    @include page-heading;
+    font-size: clamp(2.4rem, 2.5vw, 3.2rem);
+  }
+  &::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    min-width: 2rem;
+    background: var(--su-border);
+  }
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding-inline: 1.8rem;
+  }
+  .title-md {
+    gap: 1.4rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}

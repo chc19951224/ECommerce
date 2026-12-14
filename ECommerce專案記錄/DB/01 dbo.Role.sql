@@ -1,0 +1,33 @@
+USE ECommerceDB
+GO
+
+IF OBJECT_ID ('dbo.Role', 'U') IS NULL
+BEGIN
+	CREATE TABLE dbo.Role (
+		Id INT IDENTITY(1, 1) NOT NULL
+			CONSTRAINT PK_Role PRIMARY KEY,
+
+		[Name] NVARCHAR(50) NOT NULL
+			CONSTRAINT UQ_Role_Name	UNIQUE,
+
+		IsActive BIT NOT NULL
+			CONSTRAINT DF_Role_IsActive	DEFAULT(1)
+			CONSTRAINT CK_Role_IsActive	CHECK(IsActive IN (0, 1)),
+
+		CreateDatetime DATETIME2(3) NOT NULL
+			CONSTRAINT DF_Role_CreateDatetime DEFAULT (
+					CONVERT (
+						DATETIME2(3),
+						SYSDATETIMEOFFSET() AT TIME ZONE 'TAIPEI STANDARD TIME'
+					)
+				),
+
+		UpdateDatetime	DATETIME2(3) NOT NULL
+			CONSTRAINT DF_Role_UpdateDatetime DEFAULT (
+					CONVERT (
+						DATETIME2(3),
+						SYSDATETIMEOFFSET() AT TIME ZONE 'TAIPEI STANDARD TIME'
+					)
+				)
+	)
+END

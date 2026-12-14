@@ -1,0 +1,27 @@
+# 前端套件與產物
+node_modules/
+dist/
+.vite/
+
+# Visual Studio 與後端產物
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# 本機設定
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+
+# 資料庫檔案
+*.mdf
+*.ndf
+*.ldf
+*.bak
+
+# 圖片檔案
+*.webp

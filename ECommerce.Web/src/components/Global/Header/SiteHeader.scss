@@ -1,0 +1,55 @@
+@use 'sass:color';
+@use '@/assets/styles/variables' as *;
+
+.header {
+  background: $clr-orange;
+  background: linear-gradient(
+    180deg,
+    $clr-orange 0%,
+    color.adjust($clr-orange, $lightness: -7%) 100%
+  );
+
+  .header-cnt-top {
+    border-bottom: 1px solid color.adjust($clr-orange, $lightness: 10%);
+  }
+
+  @media screen and (max-width: 992px) {
+    .header-cnt-top {
+      flex-direction: column;
+      .header-cnt-top-l {
+        margin-bottom: 4px;
+      }
+    }
+  }
+}
+
+.header-user {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.header-user-avatar {
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.header-user .bi-person-circle {
+  font-size: 2rem;
+}
+
+.header-auth-button {
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.header-auth-button:hover {
+  text-decoration: underline;
+}

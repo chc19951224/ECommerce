@@ -1,0 +1,39 @@
+USE ECommerceDB
+GO
+
+IF OBJECT_ID ('dbo.AppUser', 'U') IS NULL
+BEGIN
+	CREATE TABLE dbo.AppUser (
+		Id INT IDENTITY(1, 1) NOT NULL
+			CONSTRAINT PK_AppUser PRIMARY KEY,
+
+		RoleId INT NOT NULL
+			CONSTRAINT FK_User_RoleId FOREIGN KEY REFERENCES dbo.[Role](Id),
+
+		[Name] VARCHAR(100) NOT NULL,
+
+		EmailAddress VARCHAR(254) NOT NULL,
+
+		NormalizedEmailAddress NVARCHAR(254) NOT NULL
+			CONSTRAINT UQ_AppUser_NormalizedEmailAddress UNIQUE,
+
+		PasswordHash VARCHAR(512) NOT NULL,
+
+		AvatarPath VARCHAR(500) NULL,
+
+		PhoneNumber VARCHAR(30) NULL,
+
+		IsActive BIT NOT NULL
+			CONSTRAINT DF_AppUser_IsActive DEFAULT (1),
+
+		SecurityStamp UNIQUEIDENTIFIER NOT NULL
+			CONSTRAINT DF_AppUser_SecurityStamp DEFAULT (NEWID()),
+
+		LastLoginDatetime DATETIME2(3) NULL,
+
+		CreateDatetime	DATETIME2(3) NOT NULL
+			CONSTRAINT DF_AppUser_CreateDatetime DEFAULT (SYSUTCDATETIME()),
+
+		UpdateDatetime	DATETIME2(3) NULL
+	)
+END

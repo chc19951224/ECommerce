@@ -1,0 +1,97 @@
+TABLE Role
+Id
+Name
+IsActive
+CreateDatetime
+UpdateDatetime
+
+
+TABLE User 
+Id 
+RoleId =  FK
+Name
+AvatarPath
+Islogin
+PasswordHash
+PhoneNumber
+EmailAddress
+CreateDatetime
+UpdateDatetime
+
+
+TABLE Category
+id
+Name
+Brand
+CreateDatetime
+UpdateDatetime
+
+
+TABLE Product
+id
+CategoryId = Category.Id  FK
+Name
+Description
+Image
+Price
+Stock
+CreateDatetime
+UpdateDatetime
+
+
+TABLE ProductImage
+Id
+ProductId = Product.Id  FK
+Path
+CreateDatetime
+UpdateDatetime
+
+
+---
+TABLE ProductReview
+id =  PK
+userid = user.id fk
+ProductId = Product.Id  FK
+Rate
+Comments
+CreateDatetime
+UpdateDatetime
+
+
+TABLE Cart
+id
+userid = user.id
+categoryId = category.id
+productid = product.id
+quantity
+totalamount
+CreateDatetime
+UpdateDatetime
+
+
+TABLE Order
+id
+userid = user.id
+productId = product.id
+number
+amount
+totalamount
+CreateDatetime
+UpdateDatetime
+
+
+TABLE Track
+id
+orderId = orde.id
+transportation
+outset
+currentlocation
+destination
+status
+CreateDatetime
+UpdateDatetime
+
+
+TABLE Transportation
+courier
+truck

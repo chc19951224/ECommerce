@@ -1,0 +1,2584 @@
+{
+  "說明": "分類下按品牌列出商品；圖片使用相對路徑。分類名稱與描述、商品描述皆為繁體中文，商品名稱保留來源英文。分類圖片使用該分類第一件商品的縮圖；無品牌的商品歸為 Unbranded。庫存保留來源的測試數值。測試價格以來源數值作為美元，按臺灣銀行 2026-12-11 16:02 牌告即期賣出匯率（1 USD = 33.15 TWD）換算並四捨五入至新臺幣整元，非實際售價。",
+  "分類": [
+    {
+      "名稱": "美妝彩妝",
+      "描述": "包含睫毛膏、眼影盤、蜜粉、口紅與指甲油等日常彩妝。",
+      "圖片": "分類/Beauty.webp",
+      "品牌": [
+        {
+          "名稱": "Essence",
+          "商品": [
+            {
+              "名稱": "Essence Mascara Lash Princess",
+              "描述": "這款睫毛膏以濃密與纖長效果聞名，持妝配方可刷出鮮明的睫毛妝感，且未經動物實驗。",
+              "價格": 331,
+              "庫存": 99,
+              "圖片": [
+                "商品/Essence Mascara Lash Princess.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Glamour Beauty",
+          "商品": [
+            {
+              "名稱": "Eyeshadow Palette with Mirror",
+              "描述": "眼影盤內含多種色調，可搭配出不同眼妝；內建鏡子方便外出時上妝或補妝。",
+              "價格": 663,
+              "庫存": 34,
+              "圖片": [
+                "商品/Eyeshadow Palette with Mirror.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Velvet Touch",
+          "商品": [
+            {
+              "名稱": "Powder Canister",
+              "描述": "細緻的透明蜜粉，用於定妝與抑制油光。粉質輕盈，能打造平滑的霧面妝感。",
+              "價格": 497,
+              "庫存": 89,
+              "圖片": [
+                "商品/Powder Canister.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Chic Cosmetics",
+          "商品": [
+            {
+              "名稱": "Red Lipstick",
+              "描述": "經典紅色口紅，膏體滑順、顯色度高，能呈現鮮明持久的唇色。",
+              "價格": 431,
+              "庫存": 91,
+              "圖片": [
+                "商品/Red Lipstick.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Nail Couture",
+          "商品": [
+            {
+              "名稱": "Red Nail Polish",
+              "描述": "濃郁亮澤的紅色指甲油，採快乾配方，在家也能輕鬆為指甲上色。",
+              "價格": 298,
+              "庫存": 79,
+              "圖片": [
+                "商品/Red Nail Polish.webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "香水香氛",
+      "描述": "收錄不同香調的香水，適合日常使用或送禮。",
+      "圖片": "分類/Fragrances.webp",
+      "品牌": [
+        {
+          "名稱": "Calvin Klein",
+          "商品": [
+            {
+              "名稱": "Calvin Klein CK One",
+              "描述": "Calvin Klein 的經典中性香水，香氣清爽乾淨，適合日常使用。",
+              "價格": 1657,
+              "庫存": 29,
+              "圖片": [
+                "商品/Calvin Klein CK One.webp",
+                "商品/Calvin Klein CK One (2).webp",
+                "商品/Calvin Klein CK One (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Chanel",
+          "商品": [
+            {
+              "名稱": "Chanel Coco Noir Eau De",
+              "描述": "Chanel Coco Noir 帶有葡萄柚、玫瑰與檀香，調性優雅而神祕，適合晚間場合。",
+              "價格": 4309,
+              "庫存": 58,
+              "圖片": [
+                "商品/Chanel Coco Noir Eau De.webp",
+                "商品/Chanel Coco Noir Eau De (2).webp",
+                "商品/Chanel Coco Noir Eau De (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Dior",
+          "商品": [
+            {
+              "名稱": "Dior J'adore",
+              "描述": "Dior J'adore 以依蘭、玫瑰與茉莉交織出華麗細緻的花香。",
+              "價格": 2983,
+              "庫存": 98,
+              "圖片": [
+                "商品/Dior J'adore.webp",
+                "商品/Dior J'adore (2).webp",
+                "商品/Dior J'adore (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Dolce & Gabbana",
+          "商品": [
+            {
+              "名稱": "Dolce Shine Eau de",
+              "描述": "Dolce & Gabbana Dolce Shine 以芒果、茉莉與淺色木質調呈現明亮活潑的果香。",
+              "價格": 2320,
+              "庫存": 4,
+              "圖片": [
+                "商品/Dolce Shine Eau de.webp",
+                "商品/Dolce Shine Eau de (2).webp",
+                "商品/Dolce Shine Eau de (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Gucci",
+          "商品": [
+            {
+              "名稱": "Gucci Bloom Eau de",
+              "描述": "Gucci Bloom 融合晚香玉、茉莉與使君子，呈現浪漫而富現代感的花香。",
+              "價格": 2652,
+              "庫存": 91,
+              "圖片": [
+                "商品/Gucci Bloom Eau de.webp",
+                "商品/Gucci Bloom Eau de (2).webp",
+                "商品/Gucci Bloom Eau de (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "家具",
+      "描述": "包含床架、沙發、床邊桌及辦公座椅等家具。",
+      "圖片": "分類/Furniture.webp",
+      "品牌": [
+        {
+          "名稱": "Annibale Colombo",
+          "商品": [
+            {
+              "名稱": "Annibale Colombo Bed",
+              "描述": "採優質材料製成的 Annibale Colombo 床架，兼顧舒適與臥室質感。",
+              "價格": 62985,
+              "庫存": 88,
+              "圖片": [
+                "商品/Annibale Colombo Bed.webp",
+                "商品/Annibale Colombo Bed (2).webp",
+                "商品/Annibale Colombo Bed (3).webp"
+              ]
+            },
+            {
+              "名稱": "Annibale Colombo Sofa",
+              "描述": "Annibale Colombo 沙發兼顧舒適坐感與細緻設計，搭配優質包覆材質，適合擺放於客廳。",
+              "價格": 82875,
+              "庫存": 60,
+              "圖片": [
+                "商品/Annibale Colombo Sofa.webp",
+                "商品/Annibale Colombo Sofa (2).webp",
+                "商品/Annibale Colombo Sofa (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Furniture Co.",
+          "商品": [
+            {
+              "名稱": "Bedside Table African Cherry",
+              "描述": "非洲櫻桃木床邊桌，兼顧擺設與收納，方便放置隨手物品。",
+              "價格": 9945,
+              "庫存": 64,
+              "圖片": [
+                "商品/Bedside Table African Cherry.webp",
+                "商品/Bedside Table African Cherry (2).webp",
+                "商品/Bedside Table African Cherry (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Knoll",
+          "商品": [
+            {
+              "名稱": "Knoll Saarinen Executive Conference Chair",
+              "描述": "採人體工學設計的主管會議椅，造型簡潔俐落，適合辦公室或會議室。",
+              "價格": 16575,
+              "庫存": 26,
+              "圖片": [
+                "商品/Knoll Saarinen Executive Conference Chair.webp",
+                "商品/Knoll Saarinen Executive Conference Chair (2).webp",
+                "商品/Knoll Saarinen Executive Conference Chair (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Bath Trends",
+          "商品": [
+            {
+              "名稱": "Wooden Bathroom Sink With Mirror",
+              "描述": "木質洗手台檯面搭配同系列鏡子，為浴室增添溫潤質感。",
+              "價格": 26520,
+              "庫存": 7,
+              "圖片": [
+                "商品/Wooden Bathroom Sink With Mirror.webp",
+                "商品/Wooden Bathroom Sink With Mirror (2).webp",
+                "商品/Wooden Bathroom Sink With Mirror (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "食品與雜貨",
+      "描述": "包含蔬果、肉品、調味料與寵物食品等日常採買用品。",
+      "圖片": "分類/Groceries.webp",
+      "品牌": [
+        {
+          "名稱": "Unbranded",
+          "商品": [
+            {
+              "名稱": "Apple",
+              "描述": "新鮮爽脆的蘋果，適合直接食用或入菜。",
+              "價格": 66,
+              "庫存": 8,
+              "圖片": [
+                "商品/Apple.webp"
+              ]
+            },
+            {
+              "名稱": "Beef Steak",
+              "描述": "優質牛排，適合燒烤，也可依喜好烹調至不同熟度。",
+              "價格": 431,
+              "庫存": 86,
+              "圖片": [
+                "商品/Beef Steak.webp"
+              ]
+            },
+            {
+              "名稱": "Cat Food",
+              "描述": "為貓咪日常飲食需求調配的營養貓飼料。",
+              "價格": 298,
+              "庫存": 46,
+              "圖片": [
+                "商品/Cat Food.webp"
+              ]
+            },
+            {
+              "名稱": "Chicken Meat",
+              "描述": "新鮮嫩口的雞肉，適合多種料理方式。",
+              "價格": 331,
+              "庫存": 97,
+              "圖片": [
+                "商品/Chicken Meat.webp",
+                "商品/Chicken Meat (2).webp"
+              ]
+            },
+            {
+              "名稱": "Cooking Oil",
+              "描述": "多用途食用油，適合油炸、拌炒及其他料理。",
+              "價格": 165,
+              "庫存": 10,
+              "圖片": [
+                "商品/Cooking Oil.webp"
+              ]
+            },
+            {
+              "名稱": "Cucumber",
+              "描述": "清脆多汁的小黃瓜，適合做沙拉、當點心或搭配主菜。",
+              "價格": 49,
+              "庫存": 84,
+              "圖片": [
+                "商品/Cucumber.webp"
+              ]
+            },
+            {
+              "名稱": "Dog Food",
+              "描述": "為狗狗調配的飼料，可提供日常所需營養。",
+              "價格": 364,
+              "庫存": 71,
+              "圖片": [
+                "商品/Dog Food.webp"
+              ]
+            },
+            {
+              "名稱": "Eggs",
+              "描述": "新鮮雞蛋，適用於烘焙、烹調，也可以做成早餐。",
+              "價格": 99,
+              "庫存": 9,
+              "圖片": [
+                "商品/Eggs.webp"
+              ]
+            },
+            {
+              "名稱": "Fish Steak",
+              "描述": "優質魚排，適合煎、烤或炙烤。",
+              "價格": 497,
+              "庫存": 74,
+              "圖片": [
+                "商品/Fish Steak.webp"
+              ]
+            },
+            {
+              "名稱": "Green Bell Pepper",
+              "描述": "新鮮青椒，能為料理增添色彩與清脆口感。",
+              "價格": 43,
+              "庫存": 33,
+              "圖片": [
+                "商品/Green Bell Pepper.webp"
+              ]
+            },
+            {
+              "名稱": "Green Chili Pepper",
+              "描述": "具有辛辣風味的青辣椒，適合為菜餚提味。",
+              "價格": 33,
+              "庫存": 3,
+              "圖片": [
+                "商品/Green Chili Pepper.webp"
+              ]
+            },
+            {
+              "名稱": "Honey Jar",
+              "描述": "方便取用的罐裝純蜂蜜，可加進飲品或淋在食物上。",
+              "價格": 232,
+              "庫存": 34,
+              "圖片": [
+                "商品/Honey Jar.webp"
+              ]
+            },
+            {
+              "名稱": "Ice Cream",
+              "描述": "口感綿密的冰淇淋，有多種口味可供選擇。",
+              "價格": 182,
+              "庫存": 27,
+              "圖片": [
+                "商品/Ice Cream.webp",
+                "商品/Ice Cream (2).webp",
+                "商品/Ice Cream (3).webp",
+                "商品/Ice Cream (4).webp"
+              ]
+            },
+            {
+              "名稱": "Juice",
+              "描述": "清爽的果汁，含有維生素，適合當作日常飲品。",
+              "價格": 132,
+              "庫存": 50,
+              "圖片": [
+                "商品/Juice.webp"
+              ]
+            },
+            {
+              "名稱": "Kiwi",
+              "描述": "奇異果富含營養，可直接食用，也能為料理增添熱帶水果風味。",
+              "價格": 83,
+              "庫存": 99,
+              "圖片": [
+                "商品/Kiwi.webp"
+              ]
+            },
+            {
+              "名稱": "Lemon",
+              "描述": "酸香鮮明的檸檬，適合入菜、烘焙或調製飲品。",
+              "價格": 26,
+              "庫存": 31,
+              "圖片": [
+                "商品/Lemon.webp"
+              ]
+            },
+            {
+              "名稱": "Milk",
+              "描述": "新鮮牛奶，可以直接飲用，也適合作為料理食材。",
+              "價格": 116,
+              "庫存": 27,
+              "圖片": [
+                "商品/Milk.webp"
+              ]
+            },
+            {
+              "名稱": "Mulberry",
+              "描述": "香甜多汁的桑椹，可直接享用，或加入甜點與早餐穀片。",
+              "價格": 165,
+              "庫存": 99,
+              "圖片": [
+                "商品/Mulberry.webp"
+              ]
+            },
+            {
+              "名稱": "Nescafe Coffee",
+              "描述": "雀巢咖啡提供多種風味配方，沖泡後口感醇厚。",
+              "價格": 265,
+              "庫存": 57,
+              "圖片": [
+                "商品/Nescafe Coffee.webp"
+              ]
+            },
+            {
+              "名稱": "Potatoes",
+              "描述": "富含澱粉的馬鈴薯，適合烘烤、做成薯泥或作為配菜。",
+              "價格": 76,
+              "庫存": 13,
+              "圖片": [
+                "商品/Potatoes.webp"
+              ]
+            },
+            {
+              "名稱": "Protein Powder",
+              "描述": "可作為日常飲食的蛋白質補充品。",
+              "價格": 663,
+              "庫存": 80,
+              "圖片": [
+                "商品/Protein Powder.webp"
+              ]
+            },
+            {
+              "名稱": "Red Onions",
+              "描述": "紅洋蔥香氣鮮明，適合為各式鹹食提味。",
+              "價格": 66,
+              "庫存": 82,
+              "圖片": [
+                "商品/Red Onions.webp"
+              ]
+            },
+            {
+              "名稱": "Rice",
+              "描述": "優質米粒，適合做白飯或作為各式料理的基底。",
+              "價格": 199,
+              "庫存": 59,
+              "圖片": [
+                "商品/Rice.webp"
+              ]
+            },
+            {
+              "名稱": "Soft Drinks",
+              "描述": "多種口味的清爽汽水，適合日常飲用。",
+              "價格": 66,
+              "庫存": 53,
+              "圖片": [
+                "商品/Soft Drinks.webp"
+              ]
+            },
+            {
+              "名稱": "Strawberry",
+              "描述": "香甜多汁的草莓，適合直接食用，也可做甜點或打成冰沙。",
+              "價格": 132,
+              "庫存": 46,
+              "圖片": [
+                "商品/Strawberry.webp"
+              ]
+            },
+            {
+              "名稱": "Tissue Paper Box",
+              "描述": "日常用盒裝面紙，紙質柔軟且具吸水性。",
+              "價格": 83,
+              "庫存": 86,
+              "圖片": [
+                "商品/Tissue Paper Box.webp",
+                "商品/Tissue Paper Box (2).webp"
+              ]
+            },
+            {
+              "名稱": "Water",
+              "描述": "純淨清爽的瓶裝水，方便日常補充水分。",
+              "價格": 33,
+              "庫存": 53,
+              "圖片": [
+                "商品/Water.webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "居家裝飾",
+      "描述": "包含相框、造型擺飾與花盆，為居家空間增添風格。",
+      "圖片": "分類/Home Decoration.webp",
+      "品牌": [
+        {
+          "名稱": "Unbranded",
+          "商品": [
+            {
+              "名稱": "Decoration Swing",
+              "描述": "細節精緻的鞦韆造型擺飾，為房間增添趣味。",
+              "價格": 1989,
+              "庫存": 47,
+              "圖片": [
+                "商品/Decoration Swing.webp",
+                "商品/Decoration Swing (2).webp",
+                "商品/Decoration Swing (3).webp"
+              ]
+            },
+            {
+              "名稱": "Family Tree Photo Frame",
+              "描述": "家族樹造型相框有多個照片欄位，可集中展示一家人的合照與回憶。",
+              "價格": 994,
+              "庫存": 77,
+              "圖片": [
+                "商品/Family Tree Photo Frame.webp"
+              ]
+            },
+            {
+              "名稱": "House Showpiece Plant",
+              "描述": "人造植栽擺飾，不需澆水或維護，也能為室內增添綠意。",
+              "價格": 1326,
+              "庫存": 28,
+              "圖片": [
+                "商品/House Showpiece Plant.webp",
+                "商品/House Showpiece Plant (2).webp",
+                "商品/House Showpiece Plant (3).webp"
+              ]
+            },
+            {
+              "名稱": "Plant Pot",
+              "描述": "線條俐落的現代風花盆，適合室內外擺放植栽。",
+              "價格": 497,
+              "庫存": 59,
+              "圖片": [
+                "商品/Plant Pot.webp",
+                "商品/Plant Pot (2).webp",
+                "商品/Plant Pot (3).webp",
+                "商品/Plant Pot (4).webp"
+              ]
+            },
+            {
+              "名稱": "Table Lamp",
+              "描述": "現代風桌燈，既可作為閱讀或工作照明，也能營造室內氣氛。",
+              "價格": 1657,
+              "庫存": 9,
+              "圖片": [
+                "商品/Table Lamp.webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "廚房用品",
+      "描述": "包含鍋鏟、打蛋器、杯具與果汁機等烹調和備餐用品。",
+      "圖片": "分類/Kitchen Accessories.webp",
+      "品牌": [
+        {
+          "名稱": "Unbranded",
+          "商品": [
+            {
+              "名稱": "Bamboo Spatula",
+              "描述": "以環保竹材製成的鍋鏟，適合翻面、攪拌與盛裝料理。",
+              "價格": 265,
+              "庫存": 37,
+              "圖片": [
+                "商品/Bamboo Spatula.webp"
+              ]
+            },
+            {
+              "名稱": "Black Aluminium Cup",
+              "描述": "耐用的黑色鋁杯，冷飲和熱飲皆可盛裝。",
+              "價格": 199,
+              "庫存": 75,
+              "圖片": [
+                "商品/Black Aluminium Cup.webp",
+                "商品/Black Aluminium Cup (2).webp"
+              ]
+            },
+            {
+              "名稱": "Black Whisk",
+              "描述": "黑色打蛋器適合攪拌和打發食材，握柄採人體工學設計。",
+              "價格": 331,
+              "庫存": 73,
+              "圖片": [
+                "商品/Black Whisk.webp"
+              ]
+            },
+            {
+              "名稱": "Boxed Blender",
+              "描述": "小巧且動力充足的果汁機，適合製作冰沙、奶昔等飲品。",
+              "價格": 1326,
+              "庫存": 9,
+              "圖片": [
+                "商品/Boxed Blender.webp",
+                "商品/Boxed Blender (2).webp",
+                "商品/Boxed Blender (3).webp",
+                "商品/Boxed Blender (4).webp"
+              ]
+            },
+            {
+              "名稱": "Carbon Steel Wok",
+              "描述": "結構紮實的碳鋼炒鍋，導熱均勻，適合快炒、煎炒與油炸。",
+              "價格": 994,
+              "庫存": 40,
+              "圖片": [
+                "商品/Carbon Steel Wok.webp"
+              ]
+            },
+            {
+              "名稱": "Chopping Board",
+              "描述": "耐用的備料砧板，適合切片、切段和剁碎食材。",
+              "價格": 431,
+              "庫存": 14,
+              "圖片": [
+                "商品/Chopping Board.webp"
+              ]
+            },
+            {
+              "名稱": "Citrus Squeezer Yellow",
+              "描述": "亮黃色的手動榨汁器，方便榨取檸檬等柑橘類水果的汁。",
+              "價格": 298,
+              "庫存": 22,
+              "圖片": [
+                "商品/Citrus Squeezer Yellow.webp"
+              ]
+            },
+            {
+              "名稱": "Egg Slicer",
+              "描述": "可將水煮蛋切成厚度均勻的薄片，方便製作沙拉與三明治。",
+              "價格": 232,
+              "庫存": 40,
+              "圖片": [
+                "商品/Egg Slicer.webp"
+              ]
+            },
+            {
+              "名稱": "Electric Stove",
+              "描述": "可移動式電爐，適合小廚房或需要額外爐口時使用。",
+              "價格": 1657,
+              "庫存": 21,
+              "圖片": [
+                "商品/Electric Stove.webp",
+                "商品/Electric Stove (2).webp",
+                "商品/Electric Stove (3).webp",
+                "商品/Electric Stove (4).webp"
+              ]
+            },
+            {
+              "名稱": "Fine Mesh Strainer",
+              "描述": "可過濾液體，也可用來過篩粉類；細密網孔有助於濾除顆粒。",
+              "價格": 331,
+              "庫存": 85,
+              "圖片": [
+                "商品/Fine Mesh Strainer.webp"
+              ]
+            },
+            {
+              "名稱": "Fork",
+              "描述": "耐用、好握的餐叉，適合日常用餐和分食。",
+              "價格": 132,
+              "庫存": 7,
+              "圖片": [
+                "商品/Fork.webp"
+              ]
+            },
+            {
+              "名稱": "Glass",
+              "描述": "透明的多用途玻璃杯，可清楚看見飲品的色澤與質地。",
+              "價格": 165,
+              "庫存": 46,
+              "圖片": [
+                "商品/Glass.webp"
+              ]
+            },
+            {
+              "名稱": "Grater Black",
+              "描述": "黑色刨絲器搭配鋒利刀面，可處理起司、蔬菜等食材。",
+              "價格": 364,
+              "庫存": 84,
+              "圖片": [
+                "商品/Grater Black.webp"
+              ]
+            },
+            {
+              "名稱": "Hand Blender",
+              "描述": "手持式攪拌棒，適合攪拌、打泥和混合食材；機身小巧，馬達有力。",
+              "價格": 1160,
+              "庫存": 84,
+              "圖片": [
+                "商品/Hand Blender.webp"
+              ]
+            },
+            {
+              "名稱": "Ice Cube Tray",
+              "描述": "可製作不同造型的冰塊，讓冰飲保持冰涼，也方便搭配不同飲品。",
+              "價格": 199,
+              "庫存": 13,
+              "圖片": [
+                "商品/Ice Cube Tray.webp"
+              ]
+            },
+            {
+              "名稱": "Kitchen Sieve",
+              "描述": "廚房細網篩，可用來過篩粉類或濾去濕性食材中的顆粒。",
+              "價格": 265,
+              "庫存": 68,
+              "圖片": [
+                "商品/Kitchen Sieve.webp"
+              ]
+            },
+            {
+              "名稱": "Knife",
+              "描述": "刀刃銳利、握柄好握的廚刀，適合切片、剁碎和切丁。",
+              "價格": 497,
+              "庫存": 7,
+              "圖片": [
+                "商品/Knife.webp"
+              ]
+            },
+            {
+              "名稱": "Lunch Box",
+              "描述": "分隔式便當盒可分開盛裝不同食物，方便帶出門用餐。",
+              "價格": 431,
+              "庫存": 94,
+              "圖片": [
+                "商品/Lunch Box.webp"
+              ]
+            },
+            {
+              "名稱": "Microwave Oven",
+              "描述": "小巧的微波爐，可快速烹調、加熱與解凍食物。",
+              "價格": 2983,
+              "庫存": 59,
+              "圖片": [
+                "商品/Microwave Oven.webp",
+                "商品/Microwave Oven (2).webp",
+                "商品/Microwave Oven (3).webp",
+                "商品/Microwave Oven (4).webp"
+              ]
+            },
+            {
+              "名稱": "Mug Tree Stand",
+              "描述": "可將常用馬克杯掛在架上，取用方便，也能節省檯面空間。",
+              "價格": 530,
+              "庫存": 88,
+              "圖片": [
+                "商品/Mug Tree Stand.webp",
+                "商品/Mug Tree Stand (2).webp"
+              ]
+            },
+            {
+              "名稱": "Pan",
+              "描述": "具不沾塗層的平底鍋，適合煎炒，食物較不易黏鍋，清潔也方便。",
+              "價格": 828,
+              "庫存": 90,
+              "圖片": [
+                "商品/Pan.webp"
+              ]
+            },
+            {
+              "名稱": "Plate",
+              "描述": "耐用且造型簡潔的餐盤，適合日常用餐或聚會。",
+              "價格": 132,
+              "庫存": 66,
+              "圖片": [
+                "商品/Plate.webp"
+              ]
+            },
+            {
+              "名稱": "Red Tongs",
+              "描述": "亮紅色廚房夾，適合翻動、夾取和分裝料理。",
+              "價格": 232,
+              "庫存": 82,
+              "圖片": [
+                "商品/Red Tongs.webp"
+              ]
+            },
+            {
+              "名稱": "Silver Pot With Glass Cap",
+              "描述": "銀色湯鍋適合煮滾與燉煮，透明玻璃鍋蓋方便查看料理狀況。",
+              "價格": 1326,
+              "庫存": 40,
+              "圖片": [
+                "商品/Silver Pot With Glass Cap.webp"
+              ]
+            },
+            {
+              "名稱": "Slotted Turner",
+              "描述": "有瀝水槽的鍋鏟，方便翻面並瀝掉多餘液體，適合煎炒。",
+              "價格": 298,
+              "庫存": 88,
+              "圖片": [
+                "商品/Slotted Turner.webp"
+              ]
+            },
+            {
+              "名稱": "Spice Rack",
+              "描述": "可集中收納香料與調味罐，讓廚房檯面保持整齊。",
+              "價格": 663,
+              "庫存": 79,
+              "圖片": [
+                "商品/Spice Rack.webp"
+              ]
+            },
+            {
+              "名稱": "Spoon",
+              "描述": "好握且耐用的湯匙，適合攪拌、盛裝或試味。",
+              "價格": 165,
+              "庫存": 59,
+              "圖片": [
+                "商品/Spoon.webp"
+              ]
+            },
+            {
+              "名稱": "Tray",
+              "描述": "可用來端送點心、開胃菜或飲品，適合招待客人。",
+              "價格": 563,
+              "庫存": 71,
+              "圖片": [
+                "商品/Tray.webp"
+              ]
+            },
+            {
+              "名稱": "Wooden Rolling Pin",
+              "描述": "經典木質擀麵棍，表面平滑、握柄穩固，方便將麵團擀至均勻厚度。",
+              "價格": 397,
+              "庫存": 80,
+              "圖片": [
+                "商品/Wooden Rolling Pin.webp"
+              ]
+            },
+            {
+              "名稱": "Yellow Peeler",
+              "描述": "亮黃色削皮器，可輕鬆削去水果與蔬菜的外皮。",
+              "價格": 199,
+              "庫存": 35,
+              "圖片": [
+                "商品/Yellow Peeler.webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "筆記型電腦",
+      "描述": "收錄不同尺寸與規格的筆記型電腦，供辦公、學習或創作使用。",
+      "圖片": "分類/Laptops.webp",
+      "品牌": [
+        {
+          "名稱": "Apple",
+          "商品": [
+            {
+              "名稱": "Apple MacBook Pro 14 Inch Space Grey",
+              "描述": "14 吋太空灰 MacBook Pro，搭載 Apple M1 Pro 晶片與 Retina 顯示器。",
+              "價格": 66300,
+              "庫存": 24,
+              "圖片": [
+                "商品/Apple MacBook Pro 14 Inch Space Grey.webp",
+                "商品/Apple MacBook Pro 14 Inch Space Grey (2).webp",
+                "商品/Apple MacBook Pro 14 Inch Space Grey (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Asus",
+          "商品": [
+            {
+              "名稱": "Asus Zenbook Pro Dual Screen Laptop",
+              "描述": "高效能雙螢幕筆電，可同時在兩個畫面上操作，適合創作者的多工需求。",
+              "價格": 59670,
+              "庫存": 45,
+              "圖片": [
+                "商品/Asus Zenbook Pro Dual Screen Laptop.webp",
+                "商品/Asus Zenbook Pro Dual Screen Laptop (2).webp",
+                "商品/Asus Zenbook Pro Dual Screen Laptop (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Huawei",
+          "商品": [
+            {
+              "名稱": "Huawei Matebook X Pro",
+              "描述": "輕薄筆電配備高解析度觸控螢幕，適合經常攜帶外出使用。",
+              "價格": 46410,
+              "庫存": 75,
+              "圖片": [
+                "商品/Huawei Matebook X Pro.webp",
+                "商品/Huawei Matebook X Pro (2).webp",
+                "商品/Huawei Matebook X Pro (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Lenovo",
+          "商品": [
+            {
+              "名稱": "Lenovo Yoga 920",
+              "描述": "可翻轉的二合一筆電，透過轉軸在筆電與平板模式之間切換。",
+              "價格": 36465,
+              "庫存": 40,
+              "圖片": [
+                "商品/Lenovo Yoga 920.webp",
+                "商品/Lenovo Yoga 920 (2).webp",
+                "商品/Lenovo Yoga 920 (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Dell",
+          "商品": [
+            {
+              "名稱": "New DELL XPS 13 9300 Laptop",
+              "描述": "小巧且效能出色的筆電，配備近乎無邊框的 InfinityEdge 顯示器，適合處理多種工作。",
+              "價格": 49725,
+              "庫存": 74,
+              "圖片": [
+                "商品/New DELL XPS 13 9300 Laptop.webp",
+                "商品/New DELL XPS 13 9300 Laptop (2).webp",
+                "商品/New DELL XPS 13 9300 Laptop (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "男士上衣",
+      "描述": "包含格紋襯衫、短袖襯衫及休閒 T 恤。",
+      "圖片": "分類/Mens Shirts.webp",
+      "品牌": [
+        {
+          "名稱": "Fashion Trends",
+          "商品": [
+            {
+              "名稱": "Blue & Black Check Shirt",
+              "描述": "採優質布料製成的藍黑格紋襯衫，穿著舒適，適合休閒及半正式場合。",
+              "價格": 994,
+              "庫存": 38,
+              "圖片": [
+                "商品/Blue & Black Check Shirt.webp",
+                "商品/Blue & Black Check Shirt (2).webp",
+                "商品/Blue & Black Check Shirt (3).webp",
+                "商品/Blue & Black Check Shirt (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Gigabyte",
+          "商品": [
+            {
+              "名稱": "Gigabyte Aorus Men Tshirt",
+              "描述": "帶有 Aorus 標誌的休閒男士 T 恤，適合喜歡電競風格的人。",
+              "價格": 828,
+              "庫存": 90,
+              "圖片": [
+                "商品/Gigabyte Aorus Men Tshirt.webp",
+                "商品/Gigabyte Aorus Men Tshirt (2).webp",
+                "商品/Gigabyte Aorus Men Tshirt (3).webp",
+                "商品/Gigabyte Aorus Men Tshirt (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Classic Wear",
+          "商品": [
+            {
+              "名稱": "Man Plaid Shirt",
+              "描述": "經典格紋男士襯衫，版型舒適，適合各種日常穿搭。",
+              "價格": 1160,
+              "庫存": 82,
+              "圖片": [
+                "商品/Man Plaid Shirt.webp",
+                "商品/Man Plaid Shirt (2).webp",
+                "商品/Man Plaid Shirt (3).webp",
+                "商品/Man Plaid Shirt (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Casual Comfort",
+          "商品": [
+            {
+              "名稱": "Man Short Sleeve Shirt",
+              "描述": "透氣舒適的短袖男士襯衫，適合在溫暖天氣穿著，輕鬆搭出俐落造型。",
+              "價格": 663,
+              "庫存": 2,
+              "圖片": [
+                "商品/Man Short Sleeve Shirt.webp",
+                "商品/Man Short Sleeve Shirt (2).webp",
+                "商品/Man Short Sleeve Shirt (3).webp",
+                "商品/Man Short Sleeve Shirt (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Urban Chic",
+          "商品": [
+            {
+              "名稱": "Men Check Shirt",
+              "描述": "經典格紋男士襯衫，款式百搭，適用於多種場合。",
+              "價格": 928,
+              "庫存": 95,
+              "圖片": [
+                "商品/Men Check Shirt.webp",
+                "商品/Men Check Shirt (2).webp",
+                "商品/Men Check Shirt (3).webp",
+                "商品/Men Check Shirt (4).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "男士鞋款",
+      "描述": "包含休閒球鞋、運動鞋及棒球釘鞋。",
+      "圖片": "分類/Mens Shoes.webp",
+      "品牌": [
+        {
+          "名稱": "Nike",
+          "商品": [
+            {
+              "名稱": "Nike Air Jordan 1 Red And Black",
+              "描述": "經典紅黑配色的 Air Jordan 1 籃球鞋，兼具辨識度與運動機能。",
+              "價格": 4972,
+              "庫存": 7,
+              "圖片": [
+                "商品/Nike Air Jordan 1 Red And Black.webp",
+                "商品/Nike Air Jordan 1 Red And Black (2).webp",
+                "商品/Nike Air Jordan 1 Red And Black (3).webp",
+                "商品/Nike Air Jordan 1 Red And Black (4).webp"
+              ]
+            },
+            {
+              "名稱": "Nike Baseball Cleats",
+              "描述": "為棒球場設計的釘鞋，提供抓地力、穩定性與支撐，適合比賽和練習。",
+              "價格": 2652,
+              "庫存": 12,
+              "圖片": [
+                "商品/Nike Baseball Cleats.webp",
+                "商品/Nike Baseball Cleats (2).webp",
+                "商品/Nike Baseball Cleats (3).webp",
+                "商品/Nike Baseball Cleats (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Puma",
+          "商品": [
+            {
+              "名稱": "Puma Future Rider Trainers",
+              "描述": "結合復古外型與現代舒適度的休閒運動鞋，適合日常穿搭。",
+              "價格": 2983,
+              "庫存": 90,
+              "圖片": [
+                "商品/Puma Future Rider Trainers.webp",
+                "商品/Puma Future Rider Trainers (2).webp",
+                "商品/Puma Future Rider Trainers (3).webp",
+                "商品/Puma Future Rider Trainers (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Off White",
+          "商品": [
+            {
+              "名稱": "Sports Sneakers Off White & Red",
+              "描述": "米白與紅色配色的運動鞋，結合運動機能與醒目的外型。",
+              "價格": 3978,
+              "庫存": 17,
+              "圖片": [
+                "商品/Sports Sneakers Off White & Red.webp",
+                "商品/Sports Sneakers Off White & Red (2).webp",
+                "商品/Sports Sneakers Off White & Red (3).webp",
+                "商品/Sports Sneakers Off White & Red (4).webp"
+              ]
+            },
+            {
+              "名稱": "Sports Sneakers Off White Red",
+              "描述": "米白紅配色的另一款休閒球鞋，造型有別於同色系列，適合日常穿著。",
+              "價格": 3646,
+              "庫存": 62,
+              "圖片": [
+                "商品/Sports Sneakers Off White Red.webp",
+                "商品/Sports Sneakers Off White Red (2).webp",
+                "商品/Sports Sneakers Off White Red (3).webp",
+                "商品/Sports Sneakers Off White Red (4).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "男士腕錶",
+      "描述": "收錄不同錶帶材質與錶面設計的男士腕錶。",
+      "圖片": "分類/Mens Watches.webp",
+      "品牌": [
+        {
+          "名稱": "Fashion Timepieces",
+          "商品": [
+            {
+              "名稱": "Brown Leather Belt Watch",
+              "描述": "搭配棕色真皮錶帶與俐落錶面的經典腕錶，款式沉穩。",
+              "價格": 2983,
+              "庫存": 32,
+              "圖片": [
+                "商品/Brown Leather Belt Watch.webp",
+                "商品/Brown Leather Belt Watch (2).webp",
+                "商品/Brown Leather Belt Watch (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Longines",
+          "商品": [
+            {
+              "名稱": "Longines Master Collection",
+              "描述": "浪琴名匠系列腕錶，以精準走時、細緻工藝與經典設計著稱。",
+              "價格": 49725,
+              "庫存": 100,
+              "圖片": [
+                "商品/Longines Master Collection.webp",
+                "商品/Longines Master Collection (2).webp",
+                "商品/Longines Master Collection (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Rolex",
+          "商品": [
+            {
+              "名稱": "Rolex Cellini Date Black Dial",
+              "描述": "黑色錶盤搭配日期顯示，呈現 Rolex Cellini 系列的經典與細緻風格。",
+              "價格": 298350,
+              "庫存": 40,
+              "圖片": [
+                "商品/Rolex Cellini Date Black Dial.webp",
+                "商品/Rolex Cellini Date Black Dial (2).webp",
+                "商品/Rolex Cellini Date Black Dial (3).webp"
+              ]
+            },
+            {
+              "名稱": "Rolex Cellini Moonphase",
+              "描述": "搭載月相功能的 Rolex Cellini 腕錶，展現細緻設計與製錶工藝。",
+              "價格": 430950,
+              "庫存": 36,
+              "圖片": [
+                "商品/Rolex Cellini Moonphase.webp",
+                "商品/Rolex Cellini Moonphase (2).webp",
+                "商品/Rolex Cellini Moonphase (3).webp"
+              ]
+            },
+            {
+              "名稱": "Rolex Datejust",
+              "描述": "配有日期視窗的經典 Rolex 腕錶，設計耐看，適合多種場合。",
+              "價格": 364650,
+              "庫存": 86,
+              "圖片": [
+                "商品/Rolex Datejust.webp",
+                "商品/Rolex Datejust (2).webp",
+                "商品/Rolex Datejust (3).webp"
+              ]
+            },
+            {
+              "名稱": "Rolex Submariner Watch",
+              "描述": "經典 Rolex 潛水錶，以耐用與防水設計聞名，具有長久的發展歷史。",
+              "價格": 464100,
+              "庫存": 55,
+              "圖片": [
+                "商品/Rolex Submariner Watch.webp",
+                "商品/Rolex Submariner Watch (2).webp",
+                "商品/Rolex Submariner Watch (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "手機與電子配件",
+      "描述": "包含無線耳機、充電配件與智慧音箱等周邊商品。",
+      "圖片": "分類/Mobile Accessories.webp",
+      "品牌": [
+        {
+          "名稱": "Amazon",
+          "商品": [
+            {
+              "名稱": "Amazon Echo Plus",
+              "描述": "內建 Alexa 語音控制的智慧音箱，可播放優質音訊，也能作為智慧家庭裝置的控制中樞。",
+              "價格": 3315,
+              "庫存": 61,
+              "圖片": [
+                "商品/Amazon Echo Plus.webp",
+                "商品/Amazon Echo Plus (2).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Apple",
+          "商品": [
+            {
+              "名稱": "Apple Airpods",
+              "描述": "無線耳機支援快速配對與 Siri，音質清晰，適合外出聆聽。",
+              "價格": 4309,
+              "庫存": 67,
+              "圖片": [
+                "商品/Apple Airpods.webp",
+                "商品/Apple Airpods (2).webp",
+                "商品/Apple Airpods (3).webp"
+              ]
+            },
+            {
+              "名稱": "Apple AirPods Max Silver",
+              "描述": "銀色耳罩式耳機，配備高傳真音訊、自適應等化與主動降噪。",
+              "價格": 18232,
+              "庫存": 59,
+              "圖片": [
+                "商品/Apple AirPods Max Silver.webp"
+              ]
+            },
+            {
+              "名稱": "Apple Airpower Wireless Charger",
+              "描述": "無線充電墊，將相容的 Apple 裝置放上去即可充電。",
+              "價格": 2652,
+              "庫存": 1,
+              "圖片": [
+                "商品/Apple Airpower Wireless Charger.webp"
+              ]
+            },
+            {
+              "名稱": "Apple HomePod Mini Cosmic Grey",
+              "描述": "太空灰智慧音箱，機身小巧，提供清晰的聲音，並可整合 Apple 智慧家庭生態系統。",
+              "價格": 3315,
+              "庫存": 27,
+              "圖片": [
+                "商品/Apple HomePod Mini Cosmic Grey.webp"
+              ]
+            },
+            {
+              "名稱": "Apple iPhone Charger",
+              "描述": "供 iPhone 充電的充電器，設計著重快速與充電效率。",
+              "價格": 663,
+              "庫存": 31,
+              "圖片": [
+                "商品/Apple iPhone Charger.webp",
+                "商品/Apple iPhone Charger (2).webp"
+              ]
+            },
+            {
+              "名稱": "Apple MagSafe Battery Pack",
+              "描述": "可磁吸在相容 iPhone 背面的行動電源，外出時可補充電力。",
+              "價格": 3315,
+              "庫存": 1,
+              "圖片": [
+                "商品/Apple MagSafe Battery Pack.webp",
+                "商品/Apple MagSafe Battery Pack (2).webp"
+              ]
+            },
+            {
+              "名稱": "Apple Watch Series 4 Gold",
+              "描述": "金色智慧手錶，具心率監測、運動紀錄與 Retina 顯示器。",
+              "價格": 11602,
+              "庫存": 33,
+              "圖片": [
+                "商品/Apple Watch Series 4 Gold.webp",
+                "商品/Apple Watch Series 4 Gold (2).webp",
+                "商品/Apple Watch Series 4 Gold (3).webp"
+              ]
+            },
+            {
+              "名稱": "iPhone 12 Silicone Case with MagSafe Plum",
+              "描述": "梅紫色矽膠保護殼專為 iPhone 12 設計，支援 MagSafe，方便吸附相容配件。",
+              "價格": 994,
+              "庫存": 69,
+              "圖片": [
+                "商品/iPhone 12 Silicone Case with MagSafe Plum.webp",
+                "商品/iPhone 12 Silicone Case with MagSafe Plum (2).webp",
+                "商品/iPhone 12 Silicone Case with MagSafe Plum (3).webp",
+                "商品/iPhone 12 Silicone Case with MagSafe Plum (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Beats",
+          "商品": [
+            {
+              "名稱": "Beats Flex Wireless Earphones",
+              "描述": "配備磁吸式耳塞的無線耳機，佩戴舒適，續航最長可達 12 小時。",
+              "價格": 1657,
+              "庫存": 50,
+              "圖片": [
+                "商品/Beats Flex Wireless Earphones.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "TechGear",
+          "商品": [
+            {
+              "名稱": "Monopod",
+              "描述": "可調整的攝影單腳架，便於穩定拍攝自拍、團體照及影片。",
+              "價格": 663,
+              "庫存": 48,
+              "圖片": [
+                "商品/Monopod.webp",
+                "商品/Monopod (2).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "GadgetMaster",
+          "商品": [
+            {
+              "名稱": "Selfie Lamp with iPhone",
+              "描述": "可固定在 iPhone 上的便攜式 LED 補光燈，可調整光線，適合自拍及視訊通話。",
+              "價格": 497,
+              "庫存": 58,
+              "圖片": [
+                "商品/Selfie Lamp with iPhone.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "SnapTech",
+          "商品": [
+            {
+              "名稱": "Selfie Stick Monopod",
+              "描述": "可伸縮且可折疊的自拍桿，支援智慧型手機與相機，方便自拍或拍攝團體照。",
+              "價格": 431,
+              "庫存": 11,
+              "圖片": [
+                "商品/Selfie Stick Monopod.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "ProVision",
+          "商品": [
+            {
+              "名稱": "TV Studio Camera Pedestal",
+              "描述": "專業攝影棚攝影機底座，可平順而精準地移動攝影機，適合轉播及節目製作。",
+              "價格": 16575,
+              "庫存": 15,
+              "圖片": [
+                "商品/TV Studio Camera Pedestal.webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "機車",
+      "描述": "包含速克達、街車與運動型機車。",
+      "圖片": "分類/Motorcycle.webp",
+      "品牌": [
+        {
+          "名稱": "Generic Motors",
+          "商品": [
+            {
+              "名稱": "Generic Motorcycle",
+              "描述": "設計均衡的通用型機車，適用於不同騎乘需求，提供舒適的騎乘體驗。",
+              "價格": 132600,
+              "庫存": 34,
+              "圖片": [
+                "商品/Generic Motorcycle.webp",
+                "商品/Generic Motorcycle (2).webp",
+                "商品/Generic Motorcycle (3).webp",
+                "商品/Generic Motorcycle (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Kawasaki",
+          "商品": [
+            {
+              "名稱": "Kawasaki Z800",
+              "描述": "動力強勁且操控靈活的 Kawasaki Z800，以醒目外型與運動性能見長。",
+              "價格": 298350,
+              "庫存": 52,
+              "圖片": [
+                "商品/Kawasaki Z800.webp",
+                "商品/Kawasaki Z800 (2).webp",
+                "商品/Kawasaki Z800 (3).webp",
+                "商品/Kawasaki Z800 (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "MotoGP",
+          "商品": [
+            {
+              "名稱": "MotoGP CI.H1",
+              "描述": "以 MotoGP 賽車技術為靈感的高性能機車，強調精密設計與動態騎乘感受。",
+              "價格": 497250,
+              "庫存": 10,
+              "圖片": [
+                "商品/MotoGP CI.H1.webp",
+                "商品/MotoGP CI.H1 (2).webp",
+                "商品/MotoGP CI.H1 (3).webp",
+                "商品/MotoGP CI.H1 (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "ScootMaster",
+          "商品": [
+            {
+              "名稱": "Scooter Motorcycle",
+              "描述": "省油實用的速克達，採低跨式車身，操作容易，適合市區通勤。",
+              "價格": 99450,
+              "庫存": 84,
+              "圖片": [
+                "商品/Scooter Motorcycle.webp",
+                "商品/Scooter Motorcycle (2).webp",
+                "商品/Scooter Motorcycle (3).webp",
+                "商品/Scooter Motorcycle (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "SpeedMaster",
+          "商品": [
+            {
+              "名稱": "Sportbike Motorcycle",
+              "描述": "採流線型空力外觀的運動型機車，設計著重速度與操控靈活性。",
+              "價格": 248625,
+              "庫存": 0,
+              "圖片": [
+                "商品/Sportbike Motorcycle.webp",
+                "商品/Sportbike Motorcycle (2).webp",
+                "商品/Sportbike Motorcycle (3).webp",
+                "商品/Sportbike Motorcycle (4).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "肌膚清潔與保養",
+      "描述": "包含洗手乳、沐浴乳及身體乳液等日常清潔保養用品。",
+      "圖片": "分類/Skin Care.webp",
+      "品牌": [
+        {
+          "名稱": "Attitude",
+          "商品": [
+            {
+              "名稱": "Attitude Super Leaves Hand Soap",
+              "描述": "添加植物葉萃取成分的洗手乳，可清潔雙手並提供滋潤，洗後手部清爽柔軟。",
+              "價格": 298,
+              "庫存": 94,
+              "圖片": [
+                "商品/Attitude Super Leaves Hand Soap.webp",
+                "商品/Attitude Super Leaves Hand Soap (2).webp",
+                "商品/Attitude Super Leaves Hand Soap (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Olay",
+          "商品": [
+            {
+              "名稱": "Olay Ultra Moisture Shea Butter Body Wash",
+              "描述": "添加乳木果油的 Olay 沐浴乳，泡沫豐富，可在清潔時滋潤肌膚。",
+              "價格": 431,
+              "庫存": 34,
+              "圖片": [
+                "商品/Olay Ultra Moisture Shea Butter Body Wash.webp",
+                "商品/Olay Ultra Moisture Shea Butter Body Wash (2).webp",
+                "商品/Olay Ultra Moisture Shea Butter Body Wash (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Vaseline",
+          "商品": [
+            {
+              "名稱": "Vaseline Men Body and Face Lotion",
+              "描述": "凡士林男士臉部與身體乳液，質地易吸收，提供長時間保濕。",
+              "價格": 331,
+              "庫存": 95,
+              "圖片": [
+                "商品/Vaseline Men Body and Face Lotion.webp",
+                "商品/Vaseline Men Body and Face Lotion (2).webp",
+                "商品/Vaseline Men Body and Face Lotion (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "智慧型手機",
+      "描述": "收錄不同品牌與型號的智慧型手機。",
+      "圖片": "分類/Smartphones.webp",
+      "品牌": [
+        {
+          "名稱": "Apple",
+          "商品": [
+            {
+              "名稱": "iPhone 5s",
+              "描述": "機身小巧的經典 iPhone，搭載當年推出時的進階功能，屬較早期的機型。",
+              "價格": 6630,
+              "庫存": 25,
+              "圖片": [
+                "商品/iPhone 5s.webp",
+                "商品/iPhone 5s (2).webp",
+                "商品/iPhone 5s (3).webp"
+              ]
+            },
+            {
+              "名稱": "iPhone 6",
+              "描述": "較前代具更大螢幕與更佳效能，推出時採用了新的外型與功能設計。",
+              "價格": 9945,
+              "庫存": 60,
+              "圖片": [
+                "商品/iPhone 6.webp",
+                "商品/iPhone 6 (2).webp",
+                "商品/iPhone 6 (3).webp"
+              ]
+            },
+            {
+              "名稱": "iPhone 13 Pro",
+              "描述": "配備出色的相機系統、高效能晶片與細緻顯示器，適合重視拍攝與效能的使用者。",
+              "價格": 36465,
+              "庫存": 56,
+              "圖片": [
+                "商品/iPhone 13 Pro.webp",
+                "商品/iPhone 13 Pro (2).webp",
+                "商品/iPhone 13 Pro (3).webp"
+              ]
+            },
+            {
+              "名稱": "iPhone X",
+              "描述": "採近乎無邊框的 OLED 顯示器，支援 Face ID 臉部辨識，是 iPhone 外型設計的重要轉變。",
+              "價格": 29835,
+              "庫存": 37,
+              "圖片": [
+                "商品/iPhone X.webp",
+                "商品/iPhone X (2).webp",
+                "商品/iPhone X (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Oppo",
+          "商品": [
+            {
+              "名稱": "Oppo A57",
+              "描述": "外型俐落的中階智慧型手機，兼顧日常效能與價格。",
+              "價格": 8287,
+              "庫存": 19,
+              "圖片": [
+                "商品/Oppo A57.webp",
+                "商品/Oppo A57 (2).webp",
+                "商品/Oppo A57 (3).webp"
+              ]
+            },
+            {
+              "名稱": "Oppo F19 Pro Plus",
+              "描述": "著重攝影功能的智慧型手機，具多種拍攝功能與出色的整體效能。",
+              "價格": 13260,
+              "庫存": 78,
+              "圖片": [
+                "商品/Oppo F19 Pro Plus.webp",
+                "商品/Oppo F19 Pro Plus (2).webp",
+                "商品/Oppo F19 Pro Plus (3).webp"
+              ]
+            },
+            {
+              "名稱": "Oppo K1",
+              "描述": "OPPO K1 系列提供不同功能與規格，兼顧外型與日常使用效能。",
+              "價格": 9945,
+              "庫存": 55,
+              "圖片": [
+                "商品/Oppo K1.webp",
+                "商品/Oppo K1 (2).webp",
+                "商品/Oppo K1 (3).webp",
+                "商品/Oppo K1 (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Realme",
+          "商品": [
+            {
+              "名稱": "Realme C35",
+              "描述": "定位親民的智慧型手機，提供日常所需功能，操作簡單且效能穩定。",
+              "價格": 4972,
+              "庫存": 48,
+              "圖片": [
+                "商品/Realme C35.webp",
+                "商品/Realme C35 (2).webp",
+                "商品/Realme C35 (3).webp"
+              ]
+            },
+            {
+              "名稱": "Realme X",
+              "描述": "配備亮眼的顯示器，兼顧效能與相機功能的中階智慧型手機。",
+              "價格": 9945,
+              "庫存": 12,
+              "圖片": [
+                "商品/Realme X.webp",
+                "商品/Realme X (2).webp",
+                "商品/Realme X (3).webp"
+              ]
+            },
+            {
+              "名稱": "Realme XT",
+              "描述": "搭載進階相機感光元件，適合重視照片與影片品質的使用者。",
+              "價格": 11602,
+              "庫存": 80,
+              "圖片": [
+                "商品/Realme XT.webp",
+                "商品/Realme XT (2).webp",
+                "商品/Realme XT (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Samsung",
+          "商品": [
+            {
+              "名稱": "Samsung Galaxy S7",
+              "描述": "旗艦智慧型手機，配備高解析度螢幕與出色的相機及運算效能。",
+              "價格": 9945,
+              "庫存": 67,
+              "圖片": [
+                "商品/Samsung Galaxy S7.webp",
+                "商品/Samsung Galaxy S7 (2).webp",
+                "商品/Samsung Galaxy S7 (3).webp"
+              ]
+            },
+            {
+              "名稱": "Samsung Galaxy S8",
+              "描述": "配備 Infinity Display 全視野螢幕，提供鮮明的畫面與進階拍攝功能。",
+              "價格": 16575,
+              "庫存": 0,
+              "圖片": [
+                "商品/Samsung Galaxy S8.webp",
+                "商品/Samsung Galaxy S8 (2).webp",
+                "商品/Samsung Galaxy S8 (3).webp"
+              ]
+            },
+            {
+              "名稱": "Samsung Galaxy S10",
+              "描述": "旗艦手機配備 Dynamic AMOLED 螢幕及多功能相機系統，兼顧顯示、拍攝與效能。",
+              "價格": 23205,
+              "庫存": 19,
+              "圖片": [
+                "商品/Samsung Galaxy S10.webp",
+                "商品/Samsung Galaxy S10 (2).webp",
+                "商品/Samsung Galaxy S10 (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Vivo",
+          "商品": [
+            {
+              "名稱": "Vivo S1",
+              "描述": "外型時尚的中階手機，配備色彩鮮明的螢幕與相機系統，適合日常使用。",
+              "價格": 8287,
+              "庫存": 50,
+              "圖片": [
+                "商品/Vivo S1.webp",
+                "商品/Vivo S1 (2).webp",
+                "商品/Vivo S1 (3).webp"
+              ]
+            },
+            {
+              "名稱": "Vivo V9",
+              "描述": "採瀏海螢幕與雙鏡頭設計，著重高畫質自拍。",
+              "價格": 9945,
+              "庫存": 82,
+              "圖片": [
+                "商品/Vivo V9.webp",
+                "商品/Vivo V9 (2).webp",
+                "商品/Vivo V9 (3).webp"
+              ]
+            },
+            {
+              "名稱": "Vivo X21",
+              "描述": "搭載螢幕下指紋辨識、高解析度顯示器與進階相機功能的智慧型手機。",
+              "價格": 16575,
+              "庫存": 7,
+              "圖片": [
+                "商品/Vivo X21.webp",
+                "商品/Vivo X21 (2).webp",
+                "商品/Vivo X21 (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "運動用品",
+      "描述": "包含各式球類、棒球手套等運動器材。",
+      "圖片": "分類/Sports Accessories.webp",
+      "品牌": [
+        {
+          "名稱": "Unbranded",
+          "商品": [
+            {
+              "名稱": "American Football",
+              "描述": "標準美式足球，適合投擲與接球，是比賽與訓練的基本器材。",
+              "價格": 663,
+              "庫存": 53,
+              "圖片": [
+                "商品/American Football.webp"
+              ]
+            },
+            {
+              "名稱": "Baseball Ball",
+              "描述": "採耐用皮革外層的標準棒球，適合投球、打擊與守備練習。",
+              "價格": 298,
+              "庫存": 100,
+              "圖片": [
+                "商品/Baseball Ball.webp"
+              ]
+            },
+            {
+              "名稱": "Baseball Glove",
+              "描述": "棒球守備用手套，協助球員接球與控球，提供舒適與防護。",
+              "價格": 828,
+              "庫存": 22,
+              "圖片": [
+                "商品/Baseball Glove.webp",
+                "商品/Baseball Glove (2).webp",
+                "商品/Baseball Glove (3).webp"
+              ]
+            },
+            {
+              "名稱": "Basketball",
+              "描述": "標準籃球，適合運球、投籃和傳球，可用於室內外球場。",
+              "價格": 497,
+              "庫存": 75,
+              "圖片": [
+                "商品/Basketball.webp"
+              ]
+            },
+            {
+              "名稱": "Basketball Rim",
+              "描述": "由堅固籃框與球網組成，可固定在籃板上，供投籃練習或比賽使用。",
+              "價格": 1326,
+              "庫存": 43,
+              "圖片": [
+                "商品/Basketball Rim.webp"
+              ]
+            },
+            {
+              "名稱": "Cricket Ball",
+              "描述": "硬式皮革板球，供投球與擊球使用，球體硬度與縫線會影響球路。",
+              "價格": 431,
+              "庫存": 30,
+              "圖片": [
+                "商品/Cricket Ball.webp"
+              ]
+            },
+            {
+              "名稱": "Cricket Bat",
+              "描述": "木製板球球拍，供打者擊球使用，有不同尺寸與設計。",
+              "價格": 994,
+              "庫存": 98,
+              "圖片": [
+                "商品/Cricket Bat.webp"
+              ]
+            },
+            {
+              "名稱": "Cricket Helmet",
+              "描述": "板球運動用頭盔，適合打者及守門員，提供面對高速來球時的防護。",
+              "價格": 1491,
+              "庫存": 10,
+              "圖片": [
+                "商品/Cricket Helmet.webp",
+                "商品/Cricket Helmet (2).webp",
+                "商品/Cricket Helmet (3).webp",
+                "商品/Cricket Helmet (4).webp"
+              ]
+            },
+            {
+              "名稱": "Cricket Wicket",
+              "描述": "包含三根柱與兩根橫木的板球門柱組，打者須在得分的同時保護門柱。",
+              "價格": 994,
+              "庫存": 25,
+              "圖片": [
+                "商品/Cricket Wicket.webp"
+              ]
+            },
+            {
+              "名稱": "Feather Shuttlecock",
+              "描述": "採天然羽毛製成的羽毛球，適合高速對打，飛行穩定。",
+              "價格": 199,
+              "庫存": 95,
+              "圖片": [
+                "商品/Feather Shuttlecock.webp"
+              ]
+            },
+            {
+              "名稱": "Football",
+              "描述": "標準足球，適合踢球、傳球及日常訓練。",
+              "價格": 596,
+              "庫存": 96,
+              "圖片": [
+                "商品/Football.webp"
+              ]
+            },
+            {
+              "名稱": "Golf Ball",
+              "描述": "表面凹點可改善飛行時的空氣動力表現，有助於提升擊球距離。",
+              "價格": 331,
+              "庫存": 84,
+              "圖片": [
+                "商品/Golf Ball.webp"
+              ]
+            },
+            {
+              "名稱": "Iron Golf",
+              "描述": "配備實心金屬桿頭的高爾夫鐵桿，適合攻果嶺、切球等擊球用途。",
+              "價格": 1657,
+              "庫存": 90,
+              "圖片": [
+                "商品/Iron Golf.webp"
+              ]
+            },
+            {
+              "名稱": "Metal Baseball Bat",
+              "描述": "由金屬合金製成的棒球棒，輕巧耐用，適合比賽及打擊練習。",
+              "價格": 994,
+              "庫存": 16,
+              "圖片": [
+                "商品/Metal Baseball Bat.webp"
+              ]
+            },
+            {
+              "名稱": "Tennis Ball",
+              "描述": "標準網球，適合比賽與日常練習，具備適合球拍擊打的彈性。",
+              "價格": 232,
+              "庫存": 28,
+              "圖片": [
+                "商品/Tennis Ball.webp"
+              ]
+            },
+            {
+              "名稱": "Tennis Racket",
+              "描述": "由拍框、拍線與握柄組成，用於擊打網球，適合練習與比賽。",
+              "價格": 1657,
+              "庫存": 6,
+              "圖片": [
+                "商品/Tennis Racket.webp"
+              ]
+            },
+            {
+              "名稱": "Volleyball",
+              "描述": "標準排球，適合接球、舉球與扣球練習，也可用於比賽。",
+              "價格": 397,
+              "庫存": 0,
+              "圖片": [
+                "商品/Volleyball.webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "太陽眼鏡",
+      "描述": "收錄不同鏡框造型與配色的太陽眼鏡。",
+      "圖片": "分類/Sunglasses.webp",
+      "品牌": [
+        {
+          "名稱": "Fashion Shades",
+          "商品": [
+            {
+              "名稱": "Black Sun Glasses",
+              "描述": "黑色鏡框搭配有色鏡片，兼顧經典外型與紫外線防護。",
+              "價格": 994,
+              "庫存": 60,
+              "圖片": [
+                "商品/Black Sun Glasses.webp",
+                "商品/Black Sun Glasses (2).webp",
+                "商品/Black Sun Glasses (3).webp"
+              ]
+            },
+            {
+              "名稱": "Classic Sun Glasses",
+              "描述": "中性色鏡框搭配防紫外線鏡片，外型經典，適合不同場合。",
+              "價格": 828,
+              "庫存": 1,
+              "圖片": [
+                "商品/Classic Sun Glasses.webp",
+                "商品/Classic Sun Glasses (2).webp",
+                "商品/Classic Sun Glasses (3).webp"
+              ]
+            },
+            {
+              "名稱": "Green and Black Glasses",
+              "描述": "綠色與黑色搭配的鏡框，造型鮮明，能為穿搭增添亮點。",
+              "價格": 1160,
+              "庫存": 24,
+              "圖片": [
+                "商品/Green and Black Glasses.webp",
+                "商品/Green and Black Glasses (2).webp",
+                "商品/Green and Black Glasses (3).webp"
+              ]
+            },
+            {
+              "名稱": "Sunglasses",
+              "描述": "採簡潔造型並具紫外線防護，適合日常穿戴。",
+              "價格": 762,
+              "庫存": 27,
+              "圖片": [
+                "商品/Sunglasses.webp",
+                "商品/Sunglasses (2).webp",
+                "商品/Sunglasses (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Fashion Fun",
+          "商品": [
+            {
+              "名稱": "Party Glasses",
+              "描述": "造型獨特或色彩繽紛的派對眼鏡，適合節慶與聚會穿搭。",
+              "價格": 663,
+              "庫存": 86,
+              "圖片": [
+                "商品/Party Glasses.webp",
+                "商品/Party Glasses (2).webp",
+                "商品/Party Glasses (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "平板電腦",
+      "描述": "包含 iPad 與 Samsung Galaxy Tab 等平板電腦。",
+      "圖片": "分類/Tablets.webp",
+      "品牌": [
+        {
+          "名稱": "Apple",
+          "商品": [
+            {
+              "名稱": "iPad Mini 2021 Starlight",
+              "描述": "2021 年款星光色 iPad mini，體積小巧，搭載 A 系列晶片與 Retina 顯示器。",
+              "價格": 16575,
+              "庫存": 47,
+              "圖片": [
+                "商品/iPad Mini 2021 Starlight.webp",
+                "商品/iPad Mini 2021 Starlight (2).webp",
+                "商品/iPad Mini 2021 Starlight (3).webp",
+                "商品/iPad Mini 2021 Starlight (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Samsung",
+          "商品": [
+            {
+              "名稱": "Samsung Galaxy Tab S8 Plus Grey",
+              "描述": "灰色 Android 平板，配備大型 AMOLED 螢幕與高效能處理器，支援 S Pen，適合工作與娛樂。",
+              "價格": 19890,
+              "庫存": 62,
+              "圖片": [
+                "商品/Samsung Galaxy Tab S8 Plus Grey.webp",
+                "商品/Samsung Galaxy Tab S8 Plus Grey (2).webp",
+                "商品/Samsung Galaxy Tab S8 Plus Grey (3).webp",
+                "商品/Samsung Galaxy Tab S8 Plus Grey (4).webp"
+              ]
+            },
+            {
+              "名稱": "Samsung Galaxy Tab White",
+              "描述": "白色 Android 平板，配備色彩鮮明的螢幕與長效電池，可應付多種日常使用需求。",
+              "價格": 11602,
+              "庫存": 92,
+              "圖片": [
+                "商品/Samsung Galaxy Tab White.webp",
+                "商品/Samsung Galaxy Tab White (2).webp",
+                "商品/Samsung Galaxy Tab White (3).webp",
+                "商品/Samsung Galaxy Tab White (4).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "日常女裝",
+      "描述": "以日常及夏季洋裝為主，包含短版與休閒款式。",
+      "圖片": "分類/Tops.webp",
+      "品牌": [
+        {
+          "名稱": "Unbranded",
+          "商品": [
+            {
+              "名稱": "Blue Frock",
+              "描述": "亮藍色洋裝，版型舒適，適合多種場合。",
+              "價格": 994,
+              "庫存": 52,
+              "圖片": [
+                "商品/Blue Frock.webp",
+                "商品/Blue Frock (2).webp",
+                "商品/Blue Frock (3).webp",
+                "商品/Blue Frock (4).webp"
+              ]
+            },
+            {
+              "名稱": "Girl Summer Dress",
+              "描述": "採輕盈布料與活潑圖案的夏季洋裝，適合炎熱天氣穿著。",
+              "價格": 663,
+              "庫存": 43,
+              "圖片": [
+                "商品/Girl Summer Dress.webp",
+                "商品/Girl Summer Dress (2).webp",
+                "商品/Girl Summer Dress (3).webp",
+                "商品/Girl Summer Dress (4).webp"
+              ]
+            },
+            {
+              "名稱": "Gray Dress",
+              "描述": "中性灰色的百搭洋裝，可依配件變換正式或休閒風格。",
+              "價格": 1160,
+              "庫存": 55,
+              "圖片": [
+                "商品/Gray Dress.webp",
+                "商品/Gray Dress (2).webp",
+                "商品/Gray Dress (3).webp",
+                "商品/Gray Dress (4).webp"
+              ]
+            },
+            {
+              "名稱": "Short Frock",
+              "描述": "活潑俏麗的短版洋裝，穿著舒適，適合休閒出遊或特別場合。",
+              "價格": 828,
+              "庫存": 22,
+              "圖片": [
+                "商品/Short Frock.webp",
+                "商品/Short Frock (2).webp",
+                "商品/Short Frock (3).webp",
+                "商品/Short Frock (4).webp"
+              ]
+            },
+            {
+              "名稱": "Tartan Dress",
+              "描述": "經典蘇格蘭格紋洋裝，帶有復古風格，適合秋冬穿搭。",
+              "價格": 1326,
+              "庫存": 73,
+              "圖片": [
+                "商品/Tartan Dress.webp",
+                "商品/Tartan Dress (2).webp",
+                "商品/Tartan Dress (3).webp",
+                "商品/Tartan Dress (4).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "汽車",
+      "描述": "收錄房車、休旅車等不同車款。",
+      "圖片": "分類/Vehicle.webp",
+      "品牌": [
+        {
+          "名稱": "Chrysler",
+          "商品": [
+            {
+              "名稱": "300 Touring",
+              "描述": "兼顧舒適與流暢駕駛感受的房車，配備著重質感。",
+              "價格": 961350,
+              "庫存": 54,
+              "圖片": [
+                "商品/300 Touring.webp",
+                "商品/300 Touring (2).webp",
+                "商品/300 Touring (3).webp",
+                "商品/300 Touring (4).webp",
+                "商品/300 Touring (5).webp",
+                "商品/300 Touring (6).webp"
+              ]
+            },
+            {
+              "名稱": "Pacifica Touring",
+              "描述": "配備齊全的廂型休旅車，兼顧乘坐舒適與家庭出遊的便利性。",
+              "價格": 1060800,
+              "庫存": 53,
+              "圖片": [
+                "商品/Pacifica Touring.webp",
+                "商品/Pacifica Touring (2).webp",
+                "商品/Pacifica Touring (3).webp",
+                "商品/Pacifica Touring (4).webp",
+                "商品/Pacifica Touring (5).webp",
+                "商品/Pacifica Touring (6).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Dodge",
+          "商品": [
+            {
+              "名稱": "Charger SXT RWD",
+              "描述": "後輪驅動的運動型房車，兼顧動力表現與日常實用性。",
+              "價格": 1093950,
+              "庫存": 57,
+              "圖片": [
+                "商品/Charger SXT RWD.webp",
+                "商品/Charger SXT RWD (2).webp",
+                "商品/Charger SXT RWD (3).webp",
+                "商品/Charger SXT RWD (4).webp",
+                "商品/Charger SXT RWD (5).webp",
+                "商品/Charger SXT RWD (6).webp"
+              ]
+            },
+            {
+              "名稱": "Dodge Hornet GT Plus",
+              "描述": "車身緊湊、操控靈活的車款，帶有運動風格，適合市區駕駛。",
+              "價格": 828750,
+              "庫存": 82,
+              "圖片": [
+                "商品/Dodge Hornet GT Plus.webp",
+                "商品/Dodge Hornet GT Plus (2).webp",
+                "商品/Dodge Hornet GT Plus (3).webp",
+                "商品/Dodge Hornet GT Plus (4).webp",
+                "商品/Dodge Hornet GT Plus (5).webp",
+                "商品/Dodge Hornet GT Plus (6).webp"
+              ]
+            },
+            {
+              "名稱": "Durango SXT RWD",
+              "描述": "空間寬敞的多用途休旅車，兼顧動力表現與家庭使用需求。",
+              "價格": 1226550,
+              "庫存": 95,
+              "圖片": [
+                "商品/Durango SXT RWD.webp",
+                "商品/Durango SXT RWD (2).webp",
+                "商品/Durango SXT RWD (3).webp",
+                "商品/Durango SXT RWD (4).webp",
+                "商品/Durango SXT RWD (5).webp",
+                "商品/Durango SXT RWD (6).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "女士包款",
+      "描述": "包含手提包、皮革包及後背包等包款。",
+      "圖片": "分類/Womens Bags.webp",
+      "品牌": [
+        {
+          "名稱": "Fashionista",
+          "商品": [
+            {
+              "名稱": "Blue Women's Handbag",
+              "描述": "亮藍色女用手提包，容量充足，內有多個分隔，適合日常使用。",
+              "價格": 1657,
+              "庫存": 76,
+              "圖片": [
+                "商品/Blue Women's Handbag.webp",
+                "商品/Blue Women's Handbag (2).webp",
+                "商品/Blue Women's Handbag (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Heshe",
+          "商品": [
+            {
+              "名稱": "Heshe Women's Leather Bag",
+              "描述": "以優質皮革製成的女用包款，款式經典耐看，作工紮實。",
+              "價格": 4309,
+              "庫存": 99,
+              "圖片": [
+                "商品/Heshe Women's Leather Bag.webp",
+                "商品/Heshe Women's Leather Bag (2).webp",
+                "商品/Heshe Women's Leather Bag (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Prada",
+          "商品": [
+            {
+              "名稱": "Prada Women Bag",
+              "描述": "帶有 Prada 標誌的設計師包款，作工細緻，風格典雅。",
+              "價格": 19890,
+              "庫存": 75,
+              "圖片": [
+                "商品/Prada Women Bag.webp",
+                "商品/Prada Women Bag (2).webp",
+                "商品/Prada Women Bag (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Urban Chic",
+          "商品": [
+            {
+              "名稱": "White Faux Leather Backpack",
+              "描述": "白色人造皮革後背包，收納空間充足，適合休閒穿搭與日常外出。",
+              "價格": 1326,
+              "庫存": 39,
+              "圖片": [
+                "商品/White Faux Leather Backpack.webp",
+                "商品/White Faux Leather Backpack (2).webp",
+                "商品/White Faux Leather Backpack (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Elegance Collection",
+          "商品": [
+            {
+              "名稱": "Women Handbag Black",
+              "描述": "經典黑色女用手提包，設計實用，可搭配不同風格的服裝。",
+              "價格": 1989,
+              "庫存": 11,
+              "圖片": [
+                "商品/Women Handbag Black.webp",
+                "商品/Women Handbag Black (2).webp",
+                "商品/Women Handbag Black (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "女士洋裝與裙裝",
+      "描述": "包含晚禮服、洋裝及裙裝套組。",
+      "圖片": "分類/Womens Dresses.webp",
+      "品牌": [
+        {
+          "名稱": "Unbranded",
+          "商品": [
+            {
+              "名稱": "Black Women's Gown",
+              "描述": "線條俐落的黑色晚禮服，風格典雅，適合正式活動或特殊場合。",
+              "價格": 4309,
+              "庫存": 25,
+              "圖片": [
+                "商品/Black Women's Gown.webp",
+                "商品/Black Women's Gown (2).webp",
+                "商品/Black Women's Gown (3).webp",
+                "商品/Black Women's Gown (4).webp"
+              ]
+            },
+            {
+              "名稱": "Corset Leather With Skirt",
+              "描述": "皮革風格的束身上衣搭配同系列裙裝，造型大膽，有鮮明的個人風格。",
+              "價格": 2983,
+              "庫存": 30,
+              "圖片": [
+                "商品/Corset Leather With Skirt.webp",
+                "商品/Corset Leather With Skirt (2).webp",
+                "商品/Corset Leather With Skirt (3).webp",
+                "商品/Corset Leather With Skirt (4).webp"
+              ]
+            },
+            {
+              "名稱": "Corset With Black Skirt",
+              "描述": "時髦束身上衣搭配經典黑裙，整體搭配俐落，適合不同場合。",
+              "價格": 2652,
+              "庫存": 33,
+              "圖片": [
+                "商品/Corset With Black Skirt.webp",
+                "商品/Corset With Black Skirt (2).webp",
+                "商品/Corset With Black Skirt (3).webp",
+                "商品/Corset With Black Skirt (4).webp"
+              ]
+            },
+            {
+              "名稱": "Dress Pea",
+              "描述": "圓點圖案洋裝，版型舒適，風格活潑，適合日常或休閒出遊。",
+              "價格": 1657,
+              "庫存": 6,
+              "圖片": [
+                "商品/Dress Pea.webp",
+                "商品/Dress Pea (2).webp",
+                "商品/Dress Pea (3).webp",
+                "商品/Dress Pea (4).webp"
+              ]
+            },
+            {
+              "名稱": "Marni Red & Black Suit",
+              "描述": "Marni 紅黑配色套裝，設計現代，呈現鮮明大膽的穿搭風格。",
+              "價格": 5967,
+              "庫存": 62,
+              "圖片": [
+                "商品/Marni Red & Black Suit.webp",
+                "商品/Marni Red & Black Suit (2).webp",
+                "商品/Marni Red & Black Suit (3).webp",
+                "商品/Marni Red & Black Suit (4).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "女士飾品",
+      "描述": "包含不同色彩與造型的耳環等飾品。",
+      "圖片": "分類/Womens Jewellery.webp",
+      "品牌": [
+        {
+          "名稱": "Unbranded",
+          "商品": [
+            {
+              "名稱": "Green Crystal Earring",
+              "描述": "經典設計搭配亮綠色水晶，適合正式場合或特別活動。",
+              "價格": 994,
+              "庫存": 54,
+              "圖片": [
+                "商品/Green Crystal Earring.webp",
+                "商品/Green Crystal Earring (2).webp",
+                "商品/Green Crystal Earring (3).webp"
+              ]
+            },
+            {
+              "名稱": "Green Oval Earring",
+              "描述": "橢圓造型搭配綠色配色，日常或正式穿搭都能配戴。",
+              "價格": 828,
+              "庫存": 73,
+              "圖片": [
+                "商品/Green Oval Earring.webp",
+                "商品/Green Oval Earring (2).webp",
+                "商品/Green Oval Earring (3).webp"
+              ]
+            },
+            {
+              "名稱": "Tropical Earring",
+              "描述": "以熱帶風格為靈感的耳環，配色鮮豔，適合搭配夏季造型。",
+              "價格": 663,
+              "庫存": 1,
+              "圖片": [
+                "商品/Tropical Earring.webp",
+                "商品/Tropical Earring (2).webp",
+                "商品/Tropical Earring (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "女士鞋款",
+      "描述": "包含拖鞋、高跟鞋及休閒鞋等款式。",
+      "圖片": "分類/Womens Shoes.webp",
+      "品牌": [
+        {
+          "名稱": "Comfort Trends",
+          "商品": [
+            {
+              "名稱": "Black & Brown Slipper",
+              "描述": "黑棕配色的休閒拖鞋，穿著舒適，適合放鬆時穿。",
+              "價格": 663,
+              "庫存": 3,
+              "圖片": [
+                "商品/Black & Brown Slipper.webp",
+                "商品/Black & Brown Slipper (2).webp",
+                "商品/Black & Brown Slipper (3).webp",
+                "商品/Black & Brown Slipper (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Calvin Klein",
+          "商品": [
+            {
+              "名稱": "Calvin Klein Heel Shoes",
+              "描述": "經典款 Calvin Klein 高跟鞋，採優質材質製成，適合正式場合。",
+              "價格": 2652,
+              "庫存": 93,
+              "圖片": [
+                "商品/Calvin Klein Heel Shoes.webp",
+                "商品/Calvin Klein Heel Shoes (2).webp",
+                "商品/Calvin Klein Heel Shoes (3).webp",
+                "商品/Calvin Klein Heel Shoes (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Fashion Diva",
+          "商品": [
+            {
+              "名稱": "Golden Shoes Woman",
+              "描述": "帶有金色光澤的女鞋，風格華麗，適合特別場合。",
+              "價格": 1657,
+              "庫存": 88,
+              "圖片": [
+                "商品/Golden Shoes Woman.webp",
+                "商品/Golden Shoes Woman (2).webp",
+                "商品/Golden Shoes Woman (3).webp",
+                "商品/Golden Shoes Woman (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Pampi",
+          "商品": [
+            {
+              "名稱": "Pampi Shoes",
+              "描述": "兼顧舒適與外型的日常鞋款，適合各式休閒穿搭。",
+              "價格": 994,
+              "庫存": 49,
+              "圖片": [
+                "商品/Pampi Shoes.webp",
+                "商品/Pampi Shoes (2).webp",
+                "商品/Pampi Shoes (3).webp",
+                "商品/Pampi Shoes (4).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Fashion Express",
+          "商品": [
+            {
+              "名稱": "Red Shoes",
+              "描述": "醒目紅色鞋款，適合派對或休閒外出，可為穿搭增添亮點。",
+              "價格": 1160,
+              "庫存": 7,
+              "圖片": [
+                "商品/Red Shoes.webp",
+                "商品/Red Shoes (2).webp",
+                "商品/Red Shoes (3).webp",
+                "商品/Red Shoes (4).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "名稱": "女士腕錶",
+      "描述": "收錄不同款式的女士腕錶，適合日常或正式穿搭。",
+      "圖片": "分類/Womens Watches.webp",
+      "品牌": [
+        {
+          "名稱": "IWC",
+          "商品": [
+            {
+              "名稱": "IWC Ingenieur Automatic Steel",
+              "描述": "不鏽鋼錶殼搭配自動上鍊機芯，兼顧耐用性、精準走時與俐落外型。",
+              "價格": 165750,
+              "庫存": 90,
+              "圖片": [
+                "商品/IWC Ingenieur Automatic Steel.webp",
+                "商品/IWC Ingenieur Automatic Steel (2).webp",
+                "商品/IWC Ingenieur Automatic Steel (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Rolex",
+          "商品": [
+            {
+              "名稱": "Rolex Cellini Moonphase",
+              "描述": "這款 Rolex 腕錶搭載月相功能，設計細緻，展現品牌製錶工藝。",
+              "價格": 530400,
+              "庫存": 52,
+              "圖片": [
+                "商品/Rolex Cellini Moonphase (4).webp",
+                "商品/Rolex Cellini Moonphase (2) (2).webp",
+                "商品/Rolex Cellini Moonphase (3) (2).webp"
+              ]
+            },
+            {
+              "名稱": "Rolex Datejust Women",
+              "描述": "經典女款 Rolex Datejust 配有日期顯示，兼顧典雅外型與實用性。",
+              "價格": 364650,
+              "庫存": 4,
+              "圖片": [
+                "商品/Rolex Datejust Women.webp",
+                "商品/Rolex Datejust Women (2).webp",
+                "商品/Rolex Datejust Women (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Fashion Gold",
+          "商品": [
+            {
+              "名稱": "Watch Gold for Women",
+              "描述": "採鍍金錶殼的女用腕錶，設計精緻，適合搭配華麗或正式造型。",
+              "價格": 26520,
+              "庫存": 0,
+              "圖片": [
+                "商品/Watch Gold for Women.webp",
+                "商品/Watch Gold for Women (2).webp",
+                "商品/Watch Gold for Women (3).webp"
+              ]
+            }
+          ]
+        },
+        {
+          "名稱": "Fashion Co.",
+          "商品": [
+            {
+              "名稱": "Women's Wrist Watch",
+              "描述": "配備舒適錶帶的日常女用腕錶，設計簡約典雅，易於搭配各種服裝。",
+              "價格": 4309,
+              "庫存": 12,
+              "圖片": [
+                "商品/Women's Wrist Watch.webp",
+                "商品/Women's Wrist Watch (2).webp",
+                "商品/Women's Wrist Watch (3).webp"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
